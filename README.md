@@ -1,2 +1,11 @@
-# wallpapers
-My collection of wallpapers
+# Wallpapers
+
+**My personal wallpaper collection**
+
+| Image | Image |
+| --- | --- |
+| ![girl-bicycle-blue-sky](images/girl-bicycle-blue-sky.jpg) | ![manga-panel](images/manga-panel.jpg) |
+| ![girl-guitar-ferris-wheel](images/girl-guitar-ferris-wheel.jpg) | ![rainy-forest](images/rainy-forest.jpg) |
+| ![girl-city-sunset](images/girl-city-sunset.jpg) | ![industrial-pipes](images/industrial-pipes.jpg) |
+| ![winged-girl-rice-fields](images/winged-girl-rice-fields.jpg) | ![rooftop-sunset](images/rooftop-sunset.jpg) |
+| ![welcome-to-silent-hill](images/welcome-to-silent-hill.jpg) | ![green-moon](images/green-moon.jpg) |
