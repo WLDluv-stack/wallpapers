@@ -1,8 +1,8 @@
 # Wallpapers
 
-**My personal wallpaper collection**
+**My personal wallpaper collection — 14 fondos en total: 11 para PC y 3 para celular.**
 
-## 💻 Para PC
+## 💻 Para PC (11)
 
 | Image | Image |
 | --- | --- |
@@ -13,7 +13,7 @@
 | ![green-moon](images/green-moon.jpg) | ![blue-forest-girl-cat](images/blue-forest-girl-cat.jpg) |
 | ![tiled-room-dark-girl](images/tiled-room-dark-girl.jpg) | |
 
-## 📱 Para celular
+## 📱 Para celular (3)
 
 | Image | Image |
 | --- | --- |
