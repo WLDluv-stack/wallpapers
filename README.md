@@ -1,8 +1,8 @@
 # Wallpapers
 
-**My personal wallpaper collection — 18 fondos en total: 15 para PC y 3 para celular.**
+**My personal wallpaper collection — 24 fondos en total: 21 para PC y 3 para celular.**
 
-## 💻 Para PC (15)
+## 💻 Para PC (21)
 
 | Image | Image |
 | --- | --- |
@@ -13,7 +13,10 @@
 | ![green-moon](images/green-moon.jpg) | ![blue-forest-girl-cat](images/blue-forest-girl-cat.jpg) |
 | ![tiled-room-dark-girl](images/tiled-room-dark-girl.jpg) | ![snowy-apartment-street-night](images/snowy-apartment-street-night.jpg) |
 | ![purple-cloudy-sky](images/purple-cloudy-sky.jpg) | ![girl-snow-pink-scarf](images/girl-snow-pink-scarf.jpg) |
-| ![snowy-street-scarf](images/snowy-street-scarf.jpg) | |
+| ![snowy-street-scarf](images/snowy-street-scarf.jpg) | ![sakura-girl-fan-pink](images/sakura-girl-fan-pink.jpg) |
+| ![girl-terminal-code](images/girl-terminal-code.jpg) | ![white-girl-white-dress](images/white-girl-white-dress.jpg) |
+| ![girl-brick-wall-city-night](images/girl-brick-wall-city-night.jpg) | ![anime-highway-blue-sky](images/anime-highway-blue-sky.jpg) |
+| ![glitch-girl-silhouette](images/glitch-girl-silhouette.jpg) | |
 
 ## 📱 Para celular (3)
 
